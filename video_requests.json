@@ -64,6 +64,11 @@
       "exercise_name" : "Barbell Hip Thrust",
       "requested_at" : "2026-10-13T16:21:26Z",
       "status" : "pending"
+    },
+    {
+      "exercise_name" : "Easy Bike Ride",
+      "requested_at" : "2026-10-22T02:22:20Z",
+      "status" : "pending"
     }
   ]
 }
